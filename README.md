@@ -17,6 +17,7 @@ LeetCode_Daily Practice
 | [0010-regular-expression-matching](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/0010-regular-expression-matching) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/mukeshsingh-dev/LeetCode_Daily-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Recursion
 |  |
 | ------- |
@@ -42,6 +43,7 @@ LeetCode_Daily Practice
 | [3882-minimum-xor-path-in-a-grid](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/mukeshsingh-dev/LeetCode_Daily-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -55,6 +57,7 @@ LeetCode_Daily Practice
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/mukeshsingh-dev/LeetCode_Daily-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Binary Search
 |  |
 | ------- |
