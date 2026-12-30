@@ -44,6 +44,7 @@ LeetCode_Daily Practice
 | [3886-sum-of-sortable-integers](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/mukeshsingh-dev/LeetCode_Daily-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/mukeshsingh-dev/LeetCode_Daily-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -58,6 +59,7 @@ LeetCode_Daily Practice
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/mukeshsingh-dev/LeetCode_Daily-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/mukeshsingh-dev/LeetCode_Daily-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -72,10 +74,12 @@ LeetCode_Daily Practice
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3886-sum-of-sortable-integers](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3886-sum-of-sortable-integers) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/mukeshsingh-dev/LeetCode_Daily-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [2333-minimum-sum-of-squared-difference](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/mukeshsingh-dev/LeetCode_Daily-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Database
 |  |
