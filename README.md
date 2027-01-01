@@ -63,6 +63,7 @@ LeetCode_Daily Practice
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/mukeshsingh-dev/LeetCode_Daily-Practice/tree/master/0278-first-bad-version) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Sorting
@@ -185,4 +186,8 @@ LeetCode_Daily Practice
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/mukeshsingh-dev/LeetCode_Daily-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
