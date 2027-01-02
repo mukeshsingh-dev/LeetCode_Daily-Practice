@@ -7,6 +7,7 @@ LeetCode_Daily Practice
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/0010-regular-expression-matching) |
+| [1796-second-largest-digit-in-a-string](https://github.com/mukeshsingh-dev/LeetCode_Daily-Practice/tree/master/1796-second-largest-digit-in-a-string) |
 | [2409-count-days-spent-together](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/2409-count-days-spent-together) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -94,6 +95,7 @@ LeetCode_Daily Practice
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/mukeshsingh-dev/LeetCode_Daily-Practice/tree/master/1796-second-largest-digit-in-a-string) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/smukesh160/LeetCode_Daily-Practice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
